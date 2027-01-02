@@ -39,6 +39,11 @@ This file is the durable, repository-backed memory pointer for future coding age
 
 ## Completed in this task (2027-01-02)
 
+- Optimised `index.html`: added high-priority profile-image preload, Open Graph/Twitter image metadata, Person JSON-LD structured data, explicit image dimensions matching the rendered square profile image, improved mobile navigation overflow handling, anchor scroll offsets, and subtle card/button hover states while preserving reduced-motion support.
+- Verified the updated HTML was committed to `main`; JSON-LD parses as valid JSON and the final stylesheet contains real line breaks (not escaped literal sequences).
+- Verified the live homepage responds and continues to expose the expected portfolio content; `robots.txt` and `sitemap.xml` are reachable. The live content fetcher could not extract the binary `profile.jpg` (empty content), so image rendering/visual sharpness is **not independently verified** by that fetch.
+- Optimization commits: `906bb63d12f69e32956120353c8e804df9c531e3` (site enhancements) and `179b27860e210e1e634e83552dc3f1aa2dd07bd7` (stylesheet formatting correction).
+
 - Created `AGENTS.md` with mandatory session bootstrap instructions, engineering standards, safety constraints, and a persistent memory update protocol.
 - Created this `PROJECT_STATE.md` handoff pointer.
 - Updated `README.md` to explicitly identify the new owner/repository username and document the agent continuity process.
@@ -46,8 +51,9 @@ This file is the durable, repository-backed memory pointer for future coding age
 
 ## Open items / next actions
 
-1. **Verify GitHub Pages settings and live deployment.** Confirm that Pages publishes from `main` and repository root, and inspect the live site after the latest commits. Record actual status and any errors.
-2. **Check LinkedIn integration.** The owner previously wanted a LinkedIn profile link/icon, but a confirmed LinkedIn URL is not present in the current page/context. Do not guess it; ask the owner when ready.
+1. **Visual QA of the latest deployment.** Confirm the new profile photo actually renders sharply on desktop and mobile; the text-based live fetch could not inspect the binary image. Also check real-device layout and social preview rendering.
+2. **Verify GitHub Pages settings.** Publishing appears live, but the Pages settings themselves were not independently inspected; confirm the source branch and root directory if needed.
+3. **Check LinkedIn integration.** The owner previously wanted a LinkedIn profile link/icon, but a confirmed LinkedIn URL is not present in the current page/context. Do not guess it; ask the owner when ready.
 3. **CV and contact details.** Add a downloadable CV and professional email/contact method only when the owner supplies or approves the exact file/details.
 4. **Profile image quality.** Current `profile.jpg` is reported as 220 × 220. Preserve it until a higher-resolution original is supplied.
 5. **Run a comprehensive QA pass** after any design/code changes: mobile and desktop layouts, keyboard/accessibility, all links and images, HTML validity, metadata, sitemap/robots, console errors, and page performance.
@@ -64,4 +70,5 @@ This file is the durable, repository-backed memory pointer for future coding age
 ## Agent activity log
 
 - **2027-01-02:** Inspected repository `drgladwinsamroy/drgladwinsamroy.github.io`. Confirmed repository owner, public visibility, default branch `main`, root files, and current portfolio content through GitHub API. Created the agent bootstrap and persistent handoff files, then updated README and recorded the commit IDs.
+- **2027-01-02:** Optimised portfolio metadata, image priority, structured data, mobile navigation, and interaction polish. Validated JSON-LD and stylesheet formatting; checked live homepage, robots.txt and sitemap availability. Profile image visual QA remains pending.
 - **Earlier project history (from prior conversation context):** The repository was initially referenced under `gladwincool636`; the owner changed to `drgladwinsamroy` to obtain the matching user-site URL. A prior deployment setup step was discussed, but live/Pages status was not confirmed in the available history.
