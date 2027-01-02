@@ -5,11 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Professional portfolio of Dr Gladwin Samroy, BHMS — homoeopathy, health education and digital health projects.">
   <meta name="theme-color" content="#102b35">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://drgladwinsamroy.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dr Gladwin Samroy | BHMS">
+  <meta property="og:description" content="Professional portfolio of Dr Gladwin Samroy, BHMS — homoeopathy, health education and digital health projects.">
+  <meta property="og:url" content="https://drgladwinsamroy.github.io/">
+  <meta name="twitter:card" content="summary">
   <title>Dr Gladwin Samroy | BHMS</title>
   <style>
     :root{--ink:#142d35;--muted:#60747a;--teal:#0c7c78;--mint:#dff3ed;--paper:#f6faf8;--line:#dce8e4;--white:#fff}
     *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-    a{color:inherit} .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    a{color:inherit} a:focus-visible{outline:3px solid #0c7c78;outline-offset:4px;border-radius:4px}
+    .skip-link{position:absolute;left:12px;top:-60px;background:#102b35;color:#fff;padding:10px 14px;border-radius:8px;z-index:100}
+    .skip-link:focus{top:12px}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
     header{position:sticky;top:0;background:rgba(246,250,248,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
     nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--teal)}
     nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}nav a{text-decoration:none;font-size:.92rem;color:var(--muted)}nav a:hover{color:var(--teal)}
@@ -25,14 +35,16 @@
     .links a{display:inline-flex;align-items:center;gap:8px;margin:8px 14px 0 0;color:var(--teal);font-weight:700;text-decoration:none;border-bottom:1px solid #9accc1}.ig-icon{width:18px;height:18px;flex:none;fill:currentColor}
     footer{padding:30px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
     @media(max-width:720px){nav{align-items:flex-start;flex-direction:column}nav ul{gap:14px;flex-wrap:wrap}.hero{padding:62px 0}.grid,.about{grid-template-columns:1fr}section{padding:54px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header><div class="wrap"><nav aria-label="Main navigation">
   <div class="brand">GLADWIN <span>·</span> PORTFOLIO</div>
   <ul><li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#projects">Projects</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#connect">Connect</a></li></ul>
 </nav></div></header>
-<main>
+<main id="main-content">
   <div class="hero"><div class="wrap">
     <div class="eyebrow">Professional portfolio</div>
     <h1>Dr Gladwin Samroy</h1>
@@ -40,7 +52,7 @@
     <div class="actions"><a class="btn primary" href="#about">Explore my profile</a><a class="btn secondary" href="#connect">Connect with me</a></div>
   </div></div>
   <section id="about"><div class="wrap about">
-    <div><img class="profile-photo" src="profile.jpg" alt="Dr Gladwin Samroy wearing a white coat and stethoscope"><div class="eyebrow">About me</div><h2>Healthcare, education and technology.</h2>
+    <div><img class="profile-photo" src="profile.jpg" width="220" height="220" alt="Dr Gladwin Samroy wearing a white coat and stethoscope" decoding="async" fetchpriority="high"><div class="eyebrow">About me</div><h2>Healthcare, education and technology.</h2>
       <p class="lead">I am a Bachelor of Homoeopathic Medicine and Surgery (BHMS) graduate from Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem. My interests include clinical practice, evidence-informed health communication, medical learning and the responsible use of digital technology in healthcare.</p>
       <p class="lead">I aim to make health information easier to understand while continuing to learn, collaborate and contribute to healthcare initiatives.</p>
       <div><span class="tag">BHMS</span><span class="tag">Health education</span><span class="tag">Digital health</span><span class="tag">Tamil + English</span></div>
@@ -69,9 +81,8 @@
     </div>
   </div></section>
   <section id="achievements"><div class="wrap"><div class="eyebrow">Recognition</div><h2>Achievements & awards</h2><div class="grid"><article class="card"><h3>Doctor’s Day Recognition Award</h3><p>Awarded by Rotary Club of Happy Salem in recognition of contribution to the medical profession.</p></article></div></div></section>
-  <section id="connect"><div class="wrap"><div class="eyebrow">Get in touch</div><h2>Let’s connect.</h2><p class="lead">For professional collaboration, educational initiatives or project discussions, connect through my public profiles.</p>
-    <div class="links"><a href="https://www.instagram.com/askyourdoctor_online/" target="_blank" rel="noopener">Ask Your Doctor <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>Instagram</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
-    <p class="lead" style="margin-top:24px;font-size:.9rem">Email: Add your preferred professional email before publishing.</p>
+  <section id="connect"><div class="wrap"><div class="eyebrow">Get in touch</div><h2>Let’s connect.</h2><p class="lead">For professional collaboration, educational initiatives or project discussions, connect through Instagram.</p>
+    <div class="links"><a href="https://www.instagram.com/askyourdoctor_online/" target="_blank" rel="noopener">Ask Your Doctor <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>Instagram</a></div>
   </div></section>
 </main>
 <footer><div class="wrap">© <span id="year"></span> Dr Gladwin Samroy · Personal professional portfolio</div></footer>
