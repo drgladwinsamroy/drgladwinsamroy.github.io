@@ -1,14 +1,24 @@
-# Gladwin Sam Roy M — Professional Portfolio
+# Dr Gladwin Samroy — Professional Portfolio
 
-A responsive, mobile-friendly personal portfolio built with plain HTML and CSS.
+A responsive personal portfolio built with semantic HTML, CSS and a small inline script.
 
-## Publish with GitHub Pages
-1. Open the repository Settings.
-2. Select Pages.
-3. Under Build and deployment, choose Deploy from a branch.
-4. Select `main` and `/(root)`, then Save.
-5. Wait for GitHub Pages to finish publishing.
+## Live website
 
-The expected site address is https://gladwincool636.github.io/drgladwinsamroy.github.io/ if using a project-site repository under this account. Check the Pages panel for the exact published URL.
+https://drgladwinsamroy.github.io/
 
-Before publishing, update the LinkedIn destination and add a professional email address in `index.html`.
+## GitHub Pages deployment
+
+The repository name `drgladwinsamroy.github.io` is configured as the account's user-site repository. Publish from the `main` branch and repository root (`/`) in **Settings → Pages → Build and deployment**.
+
+The live site should be available at the URL above after GitHub Pages finishes deploying.
+
+## Site files
+
+- `index.html` — portfolio markup, styles, metadata and footer year.
+- `profile.jpg` — profile photograph. Current source dimensions: 220 × 220 pixels.
+
+## Maintenance notes
+
+- Replace `profile.jpg` only with the owner's original, high-resolution photograph to improve sharpness. Avoid enlarging the current low-resolution file.
+- Update public social links only with the owner's confirmed profile URLs.
+- Add a professional email address only after the owner supplies the address.
