@@ -96,3 +96,14 @@ This file is the durable, repository-backed memory pointer for future coding age
 - Main QA observations: hero/portrait, sticky nav, all five in-page anchors, About facts, journey, two projects and Instagram link, Connect/footer, no visible clipping/overlap/horizontal overflow/broken image, legible typography all passed in desktop browser inspection. No data changed and no test records created.
 - **UNVERIFIED:** mobile viewport could not be resized in the TinyFish test environment; keyboard focus indicators were not fully exercised by keyboard. No visible deployment SHA/build ID was exposed by the page.
 - Next: perform a real narrow-screen check on a phone (including horizontal nav scrolling and portrait scaling), then a keyboard-only tab pass. No additional plugin is required; existing TinyFish Website QA was sufficient.
+
+
+## Completed in this task (2027-01-03) — portrait and heading refinement
+
+- Removed the short decorative line before all eyebrow/section labels by disabling `.eyebrow::before`; the actual h1/h2/h3 headings had no stray leading characters.
+- Simplified the portrait presentation: removed the offset decorative frame and layered white card, retained the full image without cropping, and applied a single rounded image treatment with a restrained shadow.
+- Increased eyebrow label and card/project heading sizes for stronger legibility and clearer visual hierarchy.
+- Updated `index.html` directly on `main`. Commit: `d675539712c03aa2821a6057605ec4b579d066a0`.
+- TinyFish read-only baseline audit (run `f60040e1-80dd-4571-889a-f46b80a13585`) inspected the live site at desktop width (~1440px): portrait asset reported as 1000×1000 with white background; six eyebrow labels had intentional leading line decorations; main h1/h2/h3 had no leading marks and heading hierarchy was judged consistent. Responsive testing was not possible because viewport resizing was unavailable.
+- **UNVERIFIED:** live deployment of commit `d675539712c03aa2821a6057605ec4b579d066a0` and visual result after the change; mobile/tablet appearance remains untested.
+- Next: run a fresh read-only TinyFish check against the deployed page, then request owner review on their Android phone for narrow-screen portrait and typography appearance.
