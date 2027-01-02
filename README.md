@@ -13,7 +13,6 @@ https://drgladwinsamroy.github.io/
 - **Clone URL:** `https://github.com/drgladwinsamroy/drgladwinsamroy.github.io.git`
 - **Default branch:** `main`
 
-The former username `gladwincool636` is superseded. Use `drgladwinsamroy` in all new repository references, documentation, deployment configuration, and canonical website references unless the owner explicitly changes it.
 
 ## Agent session continuity — read this first
 
