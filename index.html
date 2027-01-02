@@ -22,77 +22,271 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dr Gladwin Samroy","honorificPrefix":"Dr","hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"BHMS"},"url":"https://drgladwinsamroy.github.io/","image":"https://drgladwinsamroy.github.io/profile.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem"}}</script>
   <title>Dr Gladwin Samroy | BHMS</title>
   <style>
-    :root{--ink:#142d35;--muted:#60747a;--teal:#0c7c78;--mint:#dff3ed;--paper:#f6faf8;--line:#dce8e4;--white:#fff}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-    a{color:inherit} section[id]{scroll-margin-top:88px} a:focus-visible{outline:3px solid #0c7c78;outline-offset:4px;border-radius:4px}
-    .skip-link{position:absolute;left:12px;top:-60px;background:#102b35;color:#fff;padding:10px 14px;border-radius:8px;z-index:100}
-    .skip-link:focus{top:12px}
-    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;background:rgba(246,250,248,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
-    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--teal)}
-    nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}nav a{text-decoration:none;font-size:.92rem;color:var(--muted);padding:7px 0;transition:color .18s ease}nav a:hover{color:var(--teal)}
-    .hero{padding:88px 0 76px;background:radial-gradient(circle at 85% 15%,#d8eee7 0,transparent 34%),linear-gradient(135deg,#f7fbf9,#edf6f2)}
-    .eyebrow{color:var(--teal);font-weight:750;text-transform:uppercase;letter-spacing:.14em;font-size:.75rem}
-    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:16px 0 20px;max-width:850px}
-    .hero p{font-size:1.15rem;color:var(--muted);max-width:680px;margin:0 0 28px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:12px 19px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--teal)}.primary{background:var(--teal);color:white}.secondary{color:var(--teal);background:transparent}
-    section{padding:70px 0;border-top:1px solid var(--line)}h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.035em;margin:8px 0 18px}.lead{color:var(--muted);max-width:760px}
-    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 28px rgba(20,45,53,.035)}.card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted)}
-    .tag{display:inline-block;background:var(--mint);color:#17645e;border-radius:999px;padding:5px 10px;font-size:.78rem;font-weight:700;margin:4px 5px 0 0}
-    .about{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.profile-photo{width:min(100%,320px);height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:24px;border:6px solid #fff;box-shadow:0 18px 48px rgba(20,45,53,.14);display:block;margin:0 auto 24px}.facts{background:#102b35;color:white;border-radius:20px;padding:26px}.facts p{color:#d2e2df;margin:0 0 15px}.facts p:last-child{margin:0}
-    .links a{display:inline-flex;align-items:center;gap:8px;margin:8px 14px 0 0;color:var(--teal);font-weight:700;text-decoration:none;border-bottom:1px solid #9accc1}.ig-icon{width:18px;height:18px;flex:none;fill:currentColor}
-    .btn{transition:background-color .18s ease,color .18s ease,transform .18s ease}.btn:hover{transform:translateY(-2px)}.primary:hover{background:#096864}.secondary:hover{background:var(--mint)}
-    .card{transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(20,45,53,.08)}
-    footer{padding:30px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-    @media(max-width:720px){nav{align-items:flex-start;flex-direction:column;gap:8px}nav ul{gap:18px;flex-wrap:nowrap;max-width:100%;overflow-x:auto;padding:2px 0 7px;scrollbar-width:thin}nav li{flex:none}.hero{padding:62px 0}.grid,.about{grid-template-columns:1fr}section{padding:54px 0}.profile-photo{width:min(100%,280px)}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+    :root {
+      color-scheme: light;
+      --ink: #142f38;
+      --muted: #60757a;
+      --teal: #087c76;
+      --teal-dark: #075e5a;
+      --mint: #e1f2ed;
+      --paper: #f7faf8;
+      --white: #fff;
+      --line: #dce8e3;
+      --navy: #102b35;
+      --shadow: 0 18px 50px rgba(18, 48, 54, .075);
+      --radius: 22px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 94px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img { max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; border-radius: 5px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .skip-link {
+      position: fixed; z-index: 100; top: 10px; left: 12px;
+      transform: translateY(-160%); padding: 10px 15px;
+      color: white; background: var(--navy); border-radius: 10px;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(247, 250, 248, .9);
+      border-bottom: 1px solid rgba(220, 232, 227, .9);
+      -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+    }
+    .nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { flex: 0 0 auto; text-decoration: none; font-size: .88rem; font-weight: 850; letter-spacing: .09em; }
+    .brand-mark { color: var(--teal); padding-inline: 4px; }
+    .nav-links { display: flex; align-items: center; gap: clamp(15px, 2.4vw, 29px); margin: 0; padding: 0; list-style: none; }
+    .nav-links a { display: inline-block; padding: 9px 0; color: #53696e; font-size: .88rem; font-weight: 650; text-decoration: none; transition: color .2s ease; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--teal); }
+    .hero {
+      position: relative; overflow: hidden; padding: clamp(62px, 9vw, 112px) 0 88px;
+      background: radial-gradient(ellipse at 83% 12%, rgba(190, 226, 214, .8), transparent 34%),
+                  radial-gradient(ellipse at 5% 95%, rgba(221, 241, 233, .75), transparent 32%),
+                  linear-gradient(135deg, #fbfdfb 0%, #edf6f1 100%);
+    }
+    .hero::after {
+      content: ""; position: absolute; width: 330px; height: 330px; right: -190px; bottom: -235px;
+      border: 1px solid rgba(8, 124, 118, .13); border-radius: 50%; pointer-events: none;
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(250px, .75fr); align-items: center; gap: clamp(36px, 7vw, 88px); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--teal); font-size: .72rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 25px; height: 1px; background: currentColor; }
+    h1 { max-width: 760px; margin: 19px 0 17px; font-size: clamp(3rem, 7.2vw, 5.7rem); line-height: .99; letter-spacing: -.065em; font-weight: 790; }
+    .hero-role { margin: 0; color: #4e686d; font-size: clamp(1.05rem, 2vw, 1.28rem); font-weight: 580; }
+    .hero-copy { max-width: 590px; margin: 18px 0 30px; color: var(--muted); font-size: 1.02rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; min-height: 48px; align-items: center; justify-content: center;
+      padding: 11px 20px; border: 1px solid var(--teal); border-radius: 999px;
+      font-size: .9rem; font-weight: 750; text-decoration: none;
+      transition: transform .2s ease, background-color .2s ease, color .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: white; background: var(--teal); box-shadow: 0 8px 18px rgba(8, 124, 118, .16); }
+    .btn-primary:hover { background: var(--teal-dark); box-shadow: 0 11px 22px rgba(8, 124, 118, .2); }
+    .btn-outline { color: var(--teal-dark); background: rgba(255,255,255,.55); }
+    .btn-outline:hover { background: var(--mint); }
+    .portrait-wrap { justify-self: center; position: relative; width: min(100%, 300px); }
+    .portrait-wrap::before { content: ""; position: absolute; inset: 18px -17px -17px 17px; border: 1px solid rgba(8,124,118,.25); border-radius: 30px; }
+    .portrait-card { position: relative; padding: 13px; border: 1px solid rgba(255,255,255,.9); border-radius: 30px; background: rgba(255,255,255,.78); box-shadow: 0 24px 60px rgba(18,48,54,.14); }
+    .profile-photo { display: block; width: 220px; max-width: 100%; height: auto; margin: auto; border-radius: 20px; object-fit: contain; }
+    .portrait-caption { padding: 13px 6px 3px; text-align: center; }
+    .portrait-caption strong { display: block; font-size: .94rem; }
+    .portrait-caption span { color: var(--muted); font-size: .78rem; }
+    section { padding: clamp(62px, 8vw, 92px) 0; border-top: 1px solid var(--line); }
+    .section-heading { max-width: 720px; margin-bottom: 30px; }
+    h2 { margin: 10px 0 13px; font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.1; letter-spacing: -.045em; }
+    .lead { max-width: 760px; margin: 0; color: var(--muted); font-size: 1.02rem; }
+    .about-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(250px, .65fr); gap: 44px; align-items: start; }
+    .about-copy p { color: var(--muted); margin: 0 0 16px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .tag { display: inline-flex; align-items: center; padding: 6px 12px; border: 1px solid #cce5dc; border-radius: 999px; color: #17645e; background: var(--mint); font-size: .77rem; font-weight: 720; }
+    .facts { padding: 27px; border-radius: var(--radius); color: white; background: linear-gradient(145deg, #123640, #0d2932); box-shadow: var(--shadow); }
+    .facts h3 { margin: 0 0 20px; font-size: 1.08rem; }
+    .fact { padding: 13px 0; border-top: 1px solid rgba(255,255,255,.14); }
+    .fact strong { display: block; margin-bottom: 3px; color: #a9dcd0; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; }
+    .fact span { color: #f3f8f6; font-size: .91rem; }
+    .timeline { position: relative; display: grid; gap: 14px; margin-top: 34px; }
+    .timeline::before { content: ""; position: absolute; left: 17px; top: 26px; bottom: 26px; width: 1px; background: #c8ded6; }
+    .timeline-item { position: relative; display: grid; grid-template-columns: 36px minmax(0,1fr); gap: 17px; align-items: start; }
+    .timeline-dot { position: relative; z-index: 1; width: 35px; height: 35px; display: grid; place-items: center; border: 1px solid #b8d9ce; border-radius: 50%; color: var(--teal); background: #eff8f3; font-size: .72rem; font-weight: 850; }
+    .card { min-width: 0; padding: 23px 25px; border: 1px solid var(--line); border-radius: 18px; background: var(--white); box-shadow: 0 7px 24px rgba(20,45,53,.035); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .card:hover { transform: translateY(-3px); border-color: #c8dfd7; box-shadow: 0 15px 34px rgba(20,45,53,.075); }
+    .card h3 { margin: 0 0 7px; font-size: 1.04rem; line-height: 1.35; }
+    .card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .projects-grid, .awards-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 30px; }
+    .project-card { display: flex; min-height: 235px; flex-direction: column; align-items: flex-start; padding: 28px; }
+    .project-index { margin-bottom: 23px; color: #78aaa0; font-size: .72rem; font-weight: 850; letter-spacing: .12em; }
+    .project-card h3 { font-size: 1.22rem; }
+    .project-card p { margin-bottom: 18px; }
+    .project-card .links { margin-top: auto; }
+    .project-card.featured { background: linear-gradient(145deg,#fff,#f2f8f5); }
+    .award-card { min-height: 155px; display: flex; gap: 16px; align-items: flex-start; }
+    .award-icon { flex: 0 0 42px; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; color: var(--teal-dark); background: var(--mint); font-size: 1.1rem; font-weight: 800; }
+    .award-card h3 { margin-top: 1px; }
+    .links a { display: inline-flex; align-items: center; gap: 8px; color: var(--teal-dark); font-weight: 750; text-decoration: none; border-bottom: 1px solid #9accc1; }
+    .links a:hover { color: #064c49; border-color: currentColor; }
+    .ig-icon { width: 17px; height: 17px; flex: none; fill: currentColor; }
+    .connect-panel { display: flex; justify-content: space-between; align-items: center; gap: 25px; padding: clamp(25px, 5vw, 42px); border: 1px solid #cfe4dc; border-radius: 24px; background: linear-gradient(120deg,#edf7f2,#fff); }
+    .connect-panel h2 { margin-bottom: 8px; }
+    .connect-panel p { max-width: 590px; margin: 0; color: var(--muted); }
+    footer { padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .footer-mark { color: var(--teal); font-weight: 800; letter-spacing: .06em; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 36px, 600px); }
+      .nav { min-height: 68px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; padding: 12px 0 8px; }
+      .nav-links { width: 100%; gap: 22px; overflow-x: auto; padding: 2px 1px 7px; scrollbar-width: thin; }
+      .nav-links li { flex: 0 0 auto; }
+      .nav-links a { font-size: .84rem; }
+      .hero { padding: 58px 0 66px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+      .hero-copy { max-width: 540px; }
+      .portrait-wrap { width: min(100%, 265px); }
+      .profile-photo { width: 220px; }
+      .about-grid { grid-template-columns: 1fr; gap: 28px; }
+      .projects-grid, .awards-grid { grid-template-columns: 1fr; }
+      .project-card { min-height: 0; }
+      .connect-panel { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 420px) {
+      .wrap { width: calc(100% - 30px); }
+      .hero { padding-top: 48px; }
+      h1 { font-size: clamp(2.7rem, 14vw, 3.7rem); }
+      .card { padding: 20px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 5px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-copy-block { animation: enter .65s ease-out both; }
+      .portrait-wrap { animation: enter .75s .08s ease-out both; }
+      @keyframes enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
   </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header><div class="wrap"><nav aria-label="Main navigation">
-  <div class="brand">GLADWIN <span>·</span> PORTFOLIO</div>
-  <ul><li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#projects">Projects</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#connect">Connect</a></li></ul>
-</nav></div></header>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Dr Gladwin Samroy portfolio home">GLADWIN<span class="brand-mark">·</span>PORTFOLIO</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 <main id="main-content">
-  <div class="hero"><div class="wrap">
-    <div class="eyebrow">Professional portfolio</div>
-    <h1>Dr Gladwin Samroy</h1>
-    <p><strong>BHMS</strong> · Homoeopathy graduate · Digital health initiatives</p>
-    <div class="actions"><a class="btn primary" href="#about">Explore my profile</a><a class="btn secondary" href="#connect">Connect with me</a></div>
-  </div></div>
-  <section id="about"><div class="wrap about">
-    <div><img class="profile-photo" src="profile.jpg" width="320" height="320" alt="Dr Gladwin Samroy wearing a white coat and stethoscope" decoding="async" fetchpriority="high"><div class="eyebrow">About me</div><h2>Healthcare, education and technology.</h2>
-      <p class="lead">I am a Bachelor of Homoeopathic Medicine and Surgery (BHMS) graduate from Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem. My interests include clinical practice, evidence-informed health communication and the responsible use of digital technology in healthcare.</p>
-      <p class="lead">I aim to make health information easier to understand while continuing to learn, collaborate and contribute to healthcare initiatives.</p>
-      <div><span class="tag">BHMS</span><span class="tag">Health education</span><span class="tag">Digital health</span><span class="tag">Tamil + English</span></div>
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy-block">
+        <div class="eyebrow">Professional portfolio</div>
+        <h1>Dr Gladwin<br>Samroy</h1>
+        <p class="hero-role">BHMS · Homoeopathy graduate · Digital health initiatives</p>
+        <p class="hero-copy">Bringing together clinical learning, accessible health communication and thoughtful digital-health initiatives.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#about">Explore my profile</a>
+          <a class="btn btn-outline" href="#connect">Connect with me</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-card">
+          <img class="profile-photo" src="profile.jpg" width="220" height="220" alt="Dr Gladwin Samroy wearing a white coat and stethoscope" decoding="async" fetchpriority="high">
+          <div class="portrait-caption"><strong>Dr Gladwin Samroy</strong><span>Bachelor of Homoeopathic Medicine and Surgery</span></div>
+        </div>
+      </div>
     </div>
-    <aside class="facts"><h3>Profile at a glance</h3>
-      <p><strong>Qualification</strong><br>BHMS</p>
-      <p><strong>Institution</strong><br>Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem</p>
-      <p><strong>Recognition</strong><br>University Bronze Medal (VMRF)</p>
-      <p><strong>Additional learning</strong><br>WHO Academy – BEC course completed</p>
-    </aside>
-  </div></section>
-  <section id="journey"><div class="wrap"><div class="eyebrow">Professional journey</div><h2>Education & development</h2>
-    <div class="grid">
-      <article class="card"><h3>Bachelor of Homoeopathic Medicine and Surgery</h3><p>Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem. Internship completed.</p></article>
-      <article class="card"><h3>University Bronze Medal</h3><p>Recognition from Vinayaka Mission’s Research Foundation (VMRF).</p></article>
-      <article class="card"><h3>WHO Academy</h3><p>Completed the BEC course.</p></article>
-      <article class="card"><h3>Professional registration</h3><p>Tamil Nadu Homoeopathy Medical Council registration approved.</p></article>
+  </div>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="eyebrow">About me</div>
+        <h2 id="about-title">Healthcare, education and technology.</h2>
+        <p>I am a Bachelor of Homoeopathic Medicine and Surgery (BHMS) graduate from Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem. My interests include clinical practice, evidence-informed health communication and the responsible use of digital technology in healthcare.</p>
+        <p>I aim to make health information easier to understand while continuing to learn, collaborate and contribute to healthcare initiatives.</p>
+        <div class="tags"><span class="tag">BHMS</span><span class="tag">Health education</span><span class="tag">Digital health</span><span class="tag">Tamil + English</span></div>
+      </div>
+      <aside class="facts" aria-label="Profile at a glance">
+        <h3>Profile at a glance</h3>
+        <div class="fact"><strong>Qualification</strong><span>BHMS</span></div>
+        <div class="fact"><strong>Institution</strong><span>Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem</span></div>
+        <div class="fact"><strong>Recognition</strong><span>University Bronze Medal (VMRF)</span></div>
+        <div class="fact"><strong>Additional learning</strong><span>WHO Academy – BEC course completed</span></div>
+      </aside>
     </div>
-  </div></section>
-  <section id="projects"><div class="wrap"><div class="eyebrow">Areas of work</div><h2>Projects & initiatives</h2><p class="lead">A growing collection of health communication and digital-health interests.</p>
-    <div class="grid">
-      <article class="card"><h3>Ask Your Doctor</h3><p>A Tamil and English health-awareness initiative focused on accessible medical education and encouraging people to seek appropriate professional care.</p><p class="links"><a href="https://www.instagram.com/askyourdoctor_online/" target="_blank" rel="noopener"><svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>Instagram</a></p></article>
-      <article class="card"><h3>FCRI–India</h3><p>Concept-stage project exploring an ABDM-integrated family cancer-risk assessment and high-risk screening pathway, with a focus on family history and multilingual access.</p><span class="tag">Concept stage</span><span class="tag">Digital health</span></article>
+  </section>
+
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-heading"><div class="eyebrow">Professional journey</div><h2 id="journey-title">Education & development</h2><p class="lead">A snapshot of the education, recognition and professional milestones that shape my journey.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-dot" aria-hidden="true">01</span><div class="card"><h3>Bachelor of Homoeopathic Medicine and Surgery</h3><p>Vinayaka Mission’s Homoeopathic Medical College & Hospital, Salem. Internship completed.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot" aria-hidden="true">02</span><div class="card"><h3>University Bronze Medal</h3><p>Recognition from Vinayaka Mission’s Research Foundation (VMRF).</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot" aria-hidden="true">03</span><div class="card"><h3>WHO Academy</h3><p>Completed the BEC course.</p></div></article>
+        <article class="timeline-item"><span class="timeline-dot" aria-hidden="true">04</span><div class="card"><h3>Professional registration</h3><p>Tamil Nadu Homoeopathy Medical Council registration approved.</p></div></article>
+      </div>
     </div>
-  </div></section>
-  <section id="achievements"><div class="wrap"><div class="eyebrow">Recognition</div><h2>Achievements & awards</h2><div class="grid"><article class="card"><h3>Doctor’s Day Recognition Award</h3><p>Awarded by Rotary Club of Happy Salem in recognition of contribution to the medical profession.</p></article></div></div></section>
-  <section id="connect"><div class="wrap"><div class="eyebrow">Get in touch</div><h2>Let’s connect.</h2><p class="lead">For professional collaboration, educational initiatives or project discussions, connect through Instagram.</p>
-    <div class="links"><a href="https://www.instagram.com/askyourdoctor_online/" target="_blank" rel="noopener">Ask Your Doctor <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>Instagram</a></div>
-  </div></section>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-heading"><div class="eyebrow">Areas of work</div><h2 id="projects-title">Projects & initiatives</h2><p class="lead">A growing collection of health communication and digital-health interests.</p></div>
+      <div class="projects-grid">
+        <article class="card project-card featured">
+          <span class="project-index">PROJECT 01</span><h3>Ask Your Doctor</h3>
+          <p>A Tamil and English health-awareness initiative focused on accessible medical education and encouraging people to seek appropriate professional care.</p>
+          <p class="links"><a href="https://www.instagram.com/askyourdoctor_online/" target="_blank" rel="noopener noreferrer"><svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>Instagram</a></p>
+        </article>
+        <article class="card project-card">
+          <span class="project-index">PROJECT 02</span><h3>FCRI–India</h3>
+          <p>Concept-stage project exploring an ABDM-integrated family cancer-risk assessment and high-risk screening pathway, with a focus on family history and multilingual access.</p>
+          <div class="tags"><span class="tag">Concept stage</span><span class="tag">Digital health</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" aria-labelledby="achievements-title">
+    <div class="wrap">
+      <div class="section-heading"><div class="eyebrow">Recognition</div><h2 id="achievements-title">Achievements & awards</h2><p class="lead">Academic recognition, continued learning and professional milestones.</p></div>
+      <div class="awards-grid">
+        <article class="card award-card"><span class="award-icon" aria-hidden="true">✦</span><div><h3>University Bronze Medal</h3><p>Vinayaka Mission’s Research Foundation (VMRF).</p></div></article>
+        <article class="card award-card"><span class="award-icon" aria-hidden="true">↗</span><div><h3>WHO Academy – BEC</h3><p>Completed the BEC course.</p></div></article>
+        <article class="card award-card"><span class="award-icon" aria-hidden="true">✓</span><div><h3>Professional registration</h3><p>Tamil Nadu Homoeopathy Medical Council registration approved.</p></div></article>
+        <article class="card award-card"><span class="award-icon" aria-hidden="true">✧</span><div><h3>Doctor’s Day Recognition Award</h3><p>Awarded by Rotary Club of Happy Salem in recognition of contribution to the medical profession.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect" aria-labelledby="connect-title">
+    <div class="wrap">
+      <div class="connect-panel">
+        <div><div class="eyebrow">Get in touch</div><h2 id="connect-title">Let’s connect.</h2><p>For professional collaboration, educational initiatives or project discussions, connect through Instagram.</p></div>
+        <div class="links"><a href="https://www.instagram.com/askyourdoctor_online/" target="_blank" rel="noopener noreferrer">Ask Your Doctor <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a></div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Dr Gladwin Samroy · Personal professional portfolio</div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Dr Gladwin Samroy · Personal professional portfolio</span><span class="footer-mark">GLADWIN · PORTFOLIO</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
