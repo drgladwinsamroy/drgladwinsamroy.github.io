@@ -42,7 +42,7 @@ This file is the durable, repository-backed memory pointer for future coding age
 - Created `AGENTS.md` with mandatory session bootstrap instructions, engineering standards, safety constraints, and a persistent memory update protocol.
 - Created this `PROJECT_STATE.md` handoff pointer.
 - Updated `README.md` to explicitly identify the new owner/repository username and document the agent continuity process.
-- Commits and post-write verification are recorded in the activity log below after the changes are made.
+- Commit IDs are recorded below; follow-up read-back verification was performed.
 
 ## Open items / next actions
 
@@ -63,5 +63,5 @@ This file is the durable, repository-backed memory pointer for future coding age
 
 ## Agent activity log
 
-- **2027-01-02:** Inspected repository `drgladwinsamroy/drgladwinsamroy.github.io`. Confirmed repository owner, public visibility, default branch `main`, root files, and current portfolio content through GitHub API. Created the agent bootstrap and persistent handoff files; README update and commit IDs to be appended after verification.
+- **2027-01-02:** Inspected repository `drgladwinsamroy/drgladwinsamroy.github.io`. Confirmed repository owner, public visibility, default branch `main`, root files, and current portfolio content through GitHub API. Created the agent bootstrap and persistent handoff files, then updated README and recorded the commit IDs.
 - **Earlier project history (from prior conversation context):** The repository was initially referenced under `gladwincool636`; the owner changed to `drgladwinsamroy` to obtain the matching user-site URL. A prior deployment setup step was discussed, but live/Pages status was not confirmed in the available history.
