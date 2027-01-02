@@ -22,7 +22,7 @@ This file is the durable, repository-backed memory pointer for future coding age
 - Repository exists under the new owner `drgladwinsamroy`.
 - GitHub API reports default branch `main`, public repository, and write/admin permissions for the connected GitHub integration.
 - Root files observed: `README.md`, `index.html`, `profile.jpg`, `robots.txt`, and `sitemap.xml`.
-- `index.html` contains the portfolio sections: About, Professional Journey, Projects & Initiatives, Achievements & Awards, and Connect.
+- `index.html` contains the portfolio sections: About, Professional Journey, Projects & Initiatives, Achievements & Awards, and Connect. Medical learning notes and healthcare career information cards have been removed (2027-01-03).
 - The page currently references `profile.jpg`; README notes that the image is 220 × 220 pixels. Do not upscale it; request/use a higher-resolution original if image sharpness needs improvement.
 - Existing social links include Instagram profiles for Ask Your Doctor, @themed_by_te, and @medpath_career. An Instagram icon is embedded in the page.
 - Existing achievement content includes the University Bronze Medal (VMRF), WHO Academy BEC course, approved Tamil Nadu Homoeopathy Medical Council registration, and Rotary Club of Happy Salem Doctor's Day Recognition Award.
@@ -75,3 +75,12 @@ This file is the durable, repository-backed memory pointer for future coding age
 - **2027-01-02:** Optimised portfolio metadata, image priority, structured data, mobile navigation, and interaction polish. Validated JSON-LD and stylesheet formatting; checked live homepage, robots.txt and sitemap availability.
 - **2027-01-02:** Corrected portrait cropping by preserving its natural aspect ratio and displaying the complete image.
 - **Earlier project history (from prior conversation context):** The repository was initially referenced under `gladwincool636`; the owner changed to `drgladwinsamroy` to obtain the matching user-site URL. A prior deployment setup step was discussed, but live/Pages status was not confirmed in the available history.
+
+
+## Completed in this task (2027-01-03)
+
+- Removed the “Medical learning & notes” and “Healthcare career information” cards and their Instagram links from the Projects & Initiatives section.
+- Updated the page description and hero summary to remove the health-education emphasis while retaining the professional portfolio, qualification, clinical practice and digital-health content.
+- Updated `index.html` directly on `main`. Commit: `ab8df1b27adb3db74f7af91a7222aef8df3a34fc`.
+- Repository write succeeded. Live GitHub Pages deployment and visual rendering have not yet been independently verified.
+
