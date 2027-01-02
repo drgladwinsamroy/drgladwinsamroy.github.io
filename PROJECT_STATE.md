@@ -84,3 +84,15 @@ This file is the durable, repository-backed memory pointer for future coding age
 - Updated `index.html` directly on `main`. Commit: `ab8df1b27adb3db74f7af91a7222aef8df3a34fc`.
 - Repository write succeeded. Live GitHub Pages deployment and visual rendering have not yet been independently verified.
 
+
+
+## Completed in this task (2027-01-03) — premium portfolio redesign
+
+- Redesigned `index.html` directly on `main` (no branch created), retaining the existing profile photo, verified qualification/institution/registration facts, WHO Academy BEC course, VMRF Bronze Medal, Rotary Club of Happy Salem Doctor’s Day award, Ask Your Doctor and FCRI–India projects, and existing Instagram link.
+- Added a two-column hero with portrait, premium teal/navy visual system, responsive layout rules, sticky navigation, a four-entry professional journey timeline, differentiated project cards, balanced four-card achievements grid, clearer Connect panel, visible keyboard focus styling, and subtle motion with reduced-motion support.
+- Commit: `e9f700a562288c907df941621cb558fc7d1e217a`.
+- TinyFish website QA run `d9734b70-7ca8-4187-81ab-9c37ad545087` initially observed an older cached/deployed version with a single achievement card; do not treat that first snapshot as the final deployment state.
+- Follow-up fresh-URL TinyFish QA run `bc0a3fe2-9b7f-413b-b323-031416489767` confirmed the live GitHub Pages page now shows all four achievement cards (University Bronze Medal, WHO Academy BEC, Tamil Nadu Homoeopathy Medical Council registration approved, Doctor’s Day Recognition Award) and the portrait in the right-hand hero column. Live deployment is accessible and the redesigned styling is present.
+- Main QA observations: hero/portrait, sticky nav, all five in-page anchors, About facts, journey, two projects and Instagram link, Connect/footer, no visible clipping/overlap/horizontal overflow/broken image, legible typography all passed in desktop browser inspection. No data changed and no test records created.
+- **UNVERIFIED:** mobile viewport could not be resized in the TinyFish test environment; keyboard focus indicators were not fully exercised by keyboard. No visible deployment SHA/build ID was exposed by the page.
+- Next: perform a real narrow-screen check on a phone (including horizontal nav scrolling and portrait scaling), then a keyboard-only tab pass. No additional plugin is required; existing TinyFish Website QA was sufficient.
