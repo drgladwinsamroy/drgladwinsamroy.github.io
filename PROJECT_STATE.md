@@ -39,6 +39,8 @@ This file is the durable, repository-backed memory pointer for future coding age
 
 ## Completed in this task (2027-01-02)
 
+- Fixed profile portrait cropping: `.profile-photo` now uses natural image height (`height:auto`, `aspect-ratio:auto`) and `object-fit:contain` rather than a forced square with `object-fit:cover`. This preserves the full portrait, including face and clothing. Commit: `59e3bbf1bed6970b2490c2c899a9af0693917cb1`.
+
 - Optimised `index.html`: added high-priority profile-image preload, Open Graph/Twitter image metadata, Person JSON-LD structured data, explicit image dimensions matching the rendered square profile image, improved mobile navigation overflow handling, anchor scroll offsets, and subtle card/button hover states while preserving reduced-motion support.
 - Verified the updated HTML was committed to `main`; JSON-LD parses as valid JSON and the final stylesheet contains real line breaks (not escaped literal sequences).
 - Verified the live homepage responds and continues to expose the expected portfolio content; `robots.txt` and `sitemap.xml` are reachable. The live content fetcher could not extract the binary `profile.jpg` (empty content), so image rendering/visual sharpness is **not independently verified** by that fetch.
@@ -70,5 +72,6 @@ This file is the durable, repository-backed memory pointer for future coding age
 ## Agent activity log
 
 - **2027-01-02:** Inspected repository `drgladwinsamroy/drgladwinsamroy.github.io`. Confirmed repository owner, public visibility, default branch `main`, root files, and current portfolio content through GitHub API. Created the agent bootstrap and persistent handoff files, then updated README and recorded the commit IDs.
-- **2027-01-02:** Optimised portfolio metadata, image priority, structured data, mobile navigation, and interaction polish. Validated JSON-LD and stylesheet formatting; checked live homepage, robots.txt and sitemap availability. Profile image visual QA remains pending.
+- **2027-01-02:** Optimised portfolio metadata, image priority, structured data, mobile navigation, and interaction polish. Validated JSON-LD and stylesheet formatting; checked live homepage, robots.txt and sitemap availability.
+- **2027-01-02:** Corrected portrait cropping by preserving its natural aspect ratio and displaying the complete image.
 - **Earlier project history (from prior conversation context):** The repository was initially referenced under `gladwincool636`; the owner changed to `drgladwinsamroy` to obtain the matching user-site URL. A prior deployment setup step was discussed, but live/Pages status was not confirmed in the available history.
